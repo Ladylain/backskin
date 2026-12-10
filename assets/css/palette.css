@@ -1,0 +1,19 @@
+/* Keyboard shortcut of a page finder entry added by a plugin (layouts/_backskin_palette.php).
+   Neutral on purpose: it takes the entry's colour, and a theme restyles .<prefix>-entry-kbd. */
+html.backskin .backskin-entry-kbd {
+    flex: none;
+    margin-left: 8px;
+    padding: 1px 6px;
+    border: 1px solid currentColor;
+    border-radius: 5px;
+    background: none;
+    box-shadow: none;
+    color: inherit;
+    font: 500 11px/16px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    opacity: .6;
+    white-space: nowrap;
+}
+/* No keyboard on phones, and the label needs the room. */
+@media (max-width: 767px), (hover: none) {
+    html.backskin .backskin-entry-kbd { display: none; }
+}

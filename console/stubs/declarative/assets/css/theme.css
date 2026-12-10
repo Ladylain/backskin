@@ -1,0 +1,10 @@
+/* {{name}}: styles of the back-office, scoped under html.backskin-theme-{{code}}.
+   Restyle October's widgets here; never copy their markup. --backskin-accent comes from theme.yaml. */
+
+html.backskin-theme-{{code}} {
+    --{{prefix}}-accent: var(--backskin-accent, #2563eb);
+}
+
+html.backskin-theme-{{code}}:not(.backskin-brand-colors) {
+    --bs-primary: var(--{{prefix}}-accent);
+}

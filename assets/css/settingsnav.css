@@ -1,0 +1,7 @@
+/* Shared by every BackSkin theme.
+   The page finder (Ctrl K, layouts/_backskin_palette.php) already searches every settings page:
+   October's own search above the Settings menu would be a second search box for the same thing.
+   Without the finder (a theme that does not include it), October's search stays. */
+html:has([data-backskin-palette]) .control-settings-nav .settings-search-toolbar-item {
+    display: none;
+}

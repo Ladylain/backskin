@@ -1,0 +1,14 @@
+code: {{code}}
+name: {{name}}
+description: ""
+author: ""
+version: 0.1.0
+manifest: 1
+kind: full
+requires:
+  october: ">=4.0 <5.0"
+assets:
+  css: [assets/css/theme.css]
+  js: [assets/js/theme.js]
+variables:
+  accent: { type: color, default: "#2563eb", label: Accent }

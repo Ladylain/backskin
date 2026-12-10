@@ -1,0 +1,6 @@
+fields:
+    standard_palette:
+        label: lucaspalomba.backskin::lang.standard_palette.label
+        comment: lucaspalomba.backskin::lang.standard_palette.comment
+        type: switch
+        default: true

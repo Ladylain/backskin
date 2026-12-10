@@ -1,0 +1,35 @@
+/* Shared by every BackSkin theme.
+   October only reveals a tree section's actions (+ and ⋮) on hover; keep them always visible
+   so they can be found. Item rows keep October's hover behaviour. */
+.component-backend-treeview ul li.treeview-section > .item-label-outer-container > .item-label-container.has-menu {
+    padding-right: 60px;
+}
+.component-backend-treeview ul li.treeview-section > .item-label-outer-container > .item-label-container.has-menu .node-menu-trigger {
+    display: inline-block;
+}
+/* Hover and keyboard focus in the theme's own colour: every theme sets --bs-primary. */
+.component-backend-treeview ul li.treeview-section > .item-label-outer-container > .item-label-container.has-menu .node-menu-trigger {
+    border-radius: var(--bs-border-radius, 6px);
+    /* A compact chip instead of October's full-height 30px square; icons keep their centre. */
+    top: 4px;
+    width: 22px;
+    height: 22px;
+    right: 4px;
+    transition: background-color .15s ease, box-shadow .15s ease;
+}
+.component-backend-treeview ul li.treeview-section > .item-label-outer-container > .item-label-container.has-menu .node-menu-trigger:is(:hover, :focus-visible) {
+    background-color: color-mix(in srgb, var(--bs-primary) 16%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--bs-primary) 35%, transparent);
+    cursor: pointer;
+}
+.component-backend-treeview ul li.treeview-section > .item-label-outer-container > .item-label-container.has-menu .node-menu-trigger:before {
+    top: 5px;
+    left: 10px;
+}
+.component-backend-treeview ul li.treeview-section > .item-label-outer-container > .item-label-container.has-menu .node-menu-trigger.section-create-button {
+    right: 34px;
+}
+.component-backend-treeview ul li.treeview-section > .item-label-outer-container > .item-label-container.has-menu .node-menu-trigger.section-create-button:before {
+    top: 5.5px;
+    left: 5.5px;
+}

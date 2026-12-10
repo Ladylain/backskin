@@ -1,0 +1,6 @@
+/* Shared by every BackSkin theme.
+   Themes round their dropdown menus and clip them (overflow: hidden) so item highlights follow
+   the corners; a menu holding submenus must not clip, or its submenus open invisible. */
+.dropdown-menu.backend-dropdownmenu:has(.has-submenus) {
+    overflow: visible !important;
+}

@@ -1,0 +1,21 @@
+/*
+ * BackSkin colour tokens: one stable set of colours that any plugin can read, whatever the theme.
+ *
+ *   .my-badge { background: var(--backskin-color-accent, var(--bs-primary)); color: var(--backskin-color-on-accent, #fff); }
+ *
+ * Each theme maps the tokens to its own colours in its stylesheet (light and dark mode).
+ * These defaults, taken from Bootstrap, apply to a theme that maps none of them.
+ * Under the standard October skin and in safe mode the tokens are absent: always give a fallback.
+ */
+html.backskin {
+    --backskin-color-accent: var(--bs-primary);
+    --backskin-color-on-accent: #ffffff;
+    --backskin-color-page: var(--bs-tertiary-bg);
+    --backskin-color-surface: var(--bs-body-bg);
+    --backskin-color-text: var(--bs-body-color);
+    --backskin-color-muted: var(--bs-secondary-color);
+    --backskin-color-border: var(--bs-border-color);
+    --backskin-color-success: var(--bs-success);
+    --backskin-color-warning: var(--bs-warning);
+    --backskin-color-danger: var(--bs-danger);
+}

@@ -1,0 +1,139 @@
+# Official BackSkin themes published as separate plugins.
+#
+# Settings > Backend themes lists, under "More BackSkin themes", every entry whose code
+# is not registered on the site (installed themes never show here).
+#
+# One entry per theme, keyed by the theme code (the code in its theme.yaml):
+#   name         theme name, shown as is
+#   plugin       plugin code, Author.Plugin
+#   accent       hex colour of the small swatch shown next to the name
+#   marketplace  October Marketplace page of the plugin (https://...). Leave it empty
+#                until the plugin is online: the theme is then listed as "Coming soon".
+#   description  one text per language (en, fr); English is used for other languages.
+
+themes:
+    amethyst:
+        name: "Amethyst"
+        plugin: LucasPalomba.AmethystSkin
+        accent: "#6c4fd6"
+        marketplace: ""
+        description:
+            en: "A soft violet fintech look on a lavender background: a floating deep violet icon rail with flyout sub-menus, a white page rounded at its top corner, with a large friendly title and, beside it, a pill search (Ctrl K), the site, the colour mode and your account; a pale lavender panel on the right for the section's pages, rounded white cards with soft violet shadows, violet and teal charts with gradient areas. Dark mode is a deep indigo night."
+            fr: "Un style fintech violet et doux sur un fond lavande : un rail d'icônes violet profond flottant, avec des sous-menus en volet, une page blanche arrondie en haut, un grand titre accueillant et, à côté, une recherche en pilule (Ctrl K), le site, le mode de couleur et votre compte ; un panneau lavande pâle à droite pour les pages de la section, des cartes blanches arrondies aux douces ombres violettes, des graphiques violet et turquoise à aires en dégradé. Le mode sombre est une nuit indigo profond."
+
+    azur:
+        name: "Azure"
+        plugin: LucasPalomba.AzureSkin
+        accent: "#2950da"
+        marketplace: ""
+        description:
+            en: "Free. A light sidebar with search, sections and collapsible sub-menus, a header with breadcrumb and account, content in bordered cards."
+            fr: "Gratuit. Une barre latérale claire avec recherche, sections et sous-menus dépliables, un en-tête avec fil d'Ariane et compte, le contenu en cartes bordées."
+
+    encre:
+        name: "Ink"
+        plugin: LucasPalomba.InkSkin
+        accent: "#22c55e"
+        marketplace: ""
+        description:
+            en: "Free. Ink and a single emerald: a near-black sidebar with sections and collapsible sub-menus, the current page as a white pill, a slim top bar with breadcrumb, a command palette (Ctrl K) and dashboard figures with trend chips."
+            fr: "Gratuit. De l'encre et un seul vert émeraude : une barre latérale presque noire avec rubriques et sous-menus repliables, la page courante en pastille blanche, une fine barre supérieure avec fil d'Ariane, une palette de commandes (Ctrl K) et des chiffres du tableau de bord avec leur tendance."
+
+    frost:
+        name: "Frost"
+        plugin: LucasPalomba.FrostSkin
+        accent: "#f59e0b"
+        marketplace: ""
+        description:
+            en: "Warm frosted glass on a cream page lit by soft amber glows: the navigation sits on the page with an amber pill for the active section and an indented page tree, a wide glass search field opens the page finder (Ctrl K), glass cards carry big dark figures, green trend lines and amber gradient buttons. Dark mode is a warm brown night."
+            fr: "Un verre dépoli chaleureux sur une page crème éclairée de lueurs ambrées : la navigation posée sur la page avec une pastille ambrée pour la section active et une arborescence de pages en retrait, un large champ de recherche de verre qui ouvre le chercheur de pages (Ctrl K), des cartes de verre aux grands chiffres sombres, des courbes de tendance vertes et des boutons en dégradé ambré. Le mode sombre est une nuit brune et chaude."
+
+    graphite:
+        name: "Graphite"
+        plugin: LucasPalomba.GraphiteSkin
+        accent: "#ff3d7f"
+        marketplace: ""
+        description:
+            en: "Charcoal with a single hot pink: pill top bar, dark band holding the page title and the page's real figures, content on a card resting on the band, gallery media library, command palette (Ctrl K)."
+            fr: "Anthracite et un seul rose vif : barre du haut en pastilles, bandeau sombre avec le titre et les chiffres réels de la page, contenu en carte posée sur le bandeau, médiathèque en galerie, palette de commandes (Ctrl K)."
+
+    onyx:
+        name: "Onyx"
+        plugin: LucasPalomba.OnyxSkin
+        accent: "#4ade80"
+        marketplace: ""
+        description:
+            en: "Deep black and one-pixel rules: sections in a compact sidebar, sub-menus as tabs, command palette (Ctrl K), full-width content and aligned figures."
+            fr: "Noir profond et filets d'un pixel : rubriques dans une barre latérale compacte, sous-menus en onglets, palette de commandes (Ctrl K), contenu pleine largeur et chiffres alignés."
+
+    peche:
+        name: "Peach"
+        plugin: LucasPalomba.PeachSkin
+        accent: "#f7941d"
+        marketplace: ""
+        description:
+            en: "A warm, airy back-office from edge to edge: a dark top bar with a search field (Ctrl K), a slim icon column, a soft orange welcome card with the page title, airy white cards with small orange accents, small grey uppercase titles, pill badges and buttons, warm orange charts. Dark mode is a warm brown evening."
+            fr: "Un back-office chaleureux et aéré, d'un bord à l'autre : une barre supérieure sombre avec un champ de recherche (Ctrl K), une fine colonne d'icônes, une douce carte d'accueil orange avec le titre de la page, des cartes blanches aérées aux petites touches orange, des petits titres gris en capitales, des badges et boutons en pilule, des graphiques orange chaud. Le mode sombre est une soirée brun chaud."
+
+    papier:
+        name: "Paper"
+        plugin: LucasPalomba.PaperSkin
+        accent: "#111111"
+        marketplace: ""
+        description:
+            en: "Editorial monochrome: white paper and black ink, a newspaper masthead set in serif with hairlines and a double rule, sub-menus in small caps, square buttons, a catalogue-style media library and dashboard figures like a daily paper. Dark mode is an inverted print."
+            fr: "Monochrome éditorial : papier blanc et encre noire, en-tête de journal en caractères à empattements avec filets fins et double filet, sous-menus en petites capitales, boutons carrés, médiathèque en catalogue et chiffres du tableau de bord comme dans un quotidien. Le mode sombre est une impression inversée."
+
+    sky:
+        name: "Sky"
+        plugin: LucasPalomba.SkySkin
+        accent: "#3b8bf5"
+        marketplace: ""
+        description:
+            en: "Two soft floating panels on a pale blue-grey background: a sidebar with your account card at the top, sections as light rows with thin icons, the current one in blue on a pale blue tint, and the site's logo and name at its foot; a large white rounded panel for the page, with a rounded search field (Ctrl K), white cards, bold figures with small coloured icon badges, and smooth blue and yellow chart lines. The menu folds into a rail of icons. Dark mode is a deep navy night."
+            fr: "Deux panneaux flottants et doux sur un fond gris bleuté : une barre latérale avec la carte de votre compte en haut, les sections en lignes légères aux icônes fines, la section active en bleu sur un fond bleu pâle, et le logo et le nom du site à son pied ; un grand panneau blanc arrondi pour la page, avec un champ de recherche arrondi (Ctrl K), des cartes blanches, des chiffres en gras avec de petites pastilles d'icônes colorées et de fines courbes lisses bleues et jaunes. Le menu se replie en rail d'icônes. Le mode sombre est une nuit bleu marine."
+
+    studio:
+        name: "Studio"
+        plugin: LucasPalomba.StudioSkin
+        accent: "#4f5bd5"
+        marketplace: ""
+        description:
+            en: "A calm, dense CRM workspace from edge to edge: a white sidebar with a small indigo logo tile, compact rows with thin icons and the current section in indigo on a light grey-indigo tint; a thin top bar with a small search field (Ctrl K) and your avatar; white panels with hairline borders on a light grey page, compact cards with a small icon and a soft indigo action across their foot, compact tables and thin indigo charts. The menu folds into a rail of icons. Dark mode is a quiet graphite."
+            fr: "Un espace de travail de CRM calme et dense, d'un bord à l'autre : une barre latérale blanche avec une petite tuile de logo indigo, des lignes compactes aux icônes fines et la section active en indigo sur une teinte gris indigo ; une fine barre supérieure avec un petit champ de recherche (Ctrl K) et votre avatar ; des panneaux blancs à filets fins sur une page gris clair, des cartes compactes avec une petite icône et une action indigo douce sur toute leur largeur en pied, des tableaux compacts et de fines courbes indigo. Le menu se replie en rail d'icônes. Le mode sombre est un graphite discret."
+
+    terracotta:
+        name: "Terracotta"
+        plugin: LucasPalomba.TerracottaSkin
+        accent: "#9c4a3e"
+        marketplace: ""
+        description:
+            en: "White sidebar with plain text sections and a soft terracotta pill, a sparse top bar, compact cards with coloured status dots, dense tables and a warm dark mode."
+            fr: "Barre latérale blanche aux rubriques en texte simple avec pastille terracotta, barre supérieure épurée, cartes compactes à points de couleur, tableaux denses et mode sombre chaud."
+
+    pitaya:
+        name: "Pitaya"
+        plugin: LucasPalomba.PitayaSkin
+        accent: "#c2185b"
+        marketplace: ""
+        description:
+            en: "A ripe-fruit workspace in deep plum: a plum sidebar of plain icon rows with the current section on a soft pill, big Fraunces page titles, bordered cards with bold figures, pitaya-pink buttons and lines, kiwi and tangerine progress bars, and small tinted tags. Dark mode is the signature plum night; light mode keeps the plum sidebar on a cream page."
+            fr: "Un atelier aux couleurs de fruits mûrs, en prune profonde : une barre latérale prune aux rubriques en icône et texte, la section active sur une pastille douce, de grands titres en Fraunces, des cartes bordées aux chiffres gras, des boutons et des courbes rose pitaya, des barres de progression kiwi et mandarine, de petites étiquettes teintées. Le mode sombre est la nuit prune emblématique ; le mode clair garde la barre prune sur une page crème."
+
+    magenta:
+        name: "Magenta"
+        plugin: LucasPalomba.MagentaSkin
+        accent: "#ff4f8b"
+        marketplace: ""
+        description:
+            en: "A premium dark workspace in warm anthracite greys with a single hot pink accent: a dense, darker sidebar with the current page on a light pill, large white page titles with a grey line under them, soft 12px panels with hairline borders, indicators beside square pink icon tiles, pink bar charts with grey hatched bars for the other series, and tables with pill filters and coloured status pills. Light mode keeps the dark sidebar on a pale grey page."
+            fr: "Un espace de travail sombre et haut de gamme en gris anthracite chauds, avec un seul accent rose vif : une barre latérale dense et plus foncée où la page courante est une pastille claire, de grands titres blancs soulignés d'une ligne grise, des panneaux doux arrondis à 12 px et bordés d'un filet, des indicateurs à côté de tuiles carrées roses, des graphiques en barres roses avec des barres grises hachurées pour les autres séries, et des tableaux avec filtres en pastilles et statuts colorés. Le mode clair garde la barre latérale sombre sur une page gris pâle."
+
+    mono:
+        name: "Mono"
+        plugin: LucasPalomba.MonoSkin
+        accent: "#111111"
+        marketplace: ""
+        description:
+            en: "A minimal, near-monochrome workspace, very airy: a light grey sidebar flush with the left edge, with thin outline icons and the current page as a small white chip with a hairline ring; a white page with a thin top bar, a wide search field and the account at the right; white panels with a faint border and tight corners, compact indicators with a small icon in a grey rounded square and a big black figure, and light tables with soft status pills. Black is the only strong colour; dark mode turns it into white. The menu folds into a rail of icons."
+            fr: "Un espace de travail minimal, presque monochrome et très aéré : une barre latérale gris clair collée au bord gauche, aux icônes fines, avec la page courante en petite pastille blanche cerclée d'un filet ; une page blanche avec une fine barre du haut, une large recherche et le compte à droite ; des panneaux blancs bordés d'un filet léger aux coins serrés, des indicateurs compacts avec une petite icône dans un carré gris arrondi et un grand chiffre noir, et des tableaux clairs avec des statuts en pastilles douces. Le noir est la seule couleur forte ; le mode sombre le change en blanc. Le menu se replie en rail d'icônes."

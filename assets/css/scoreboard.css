@@ -1,0 +1,78 @@
+/*
+ * Scoreboard placement shared by every BackSkin theme. Only the layout lives here: the look of
+ * the scoreboard (cards, charts, legends, goal meter) belongs to each theme.
+ *
+ * Right of the list: `scoreboardPosition: right` in the list configuration (body class set by
+ * BackSkin), or `class="scoreboard backskin-side"` in a view. The scoreboard becomes a column
+ * next to the list on wide screens and returns above it below 992px.
+ */
+@media (min-width: 992px) {
+    body.backskin-scoreboard-right :has(> .scoreboard),
+    :has(> .scoreboard.backskin-side) {
+        /* Themes frame the list page their own way (often a flex column with its own scroll):
+           in this opt-in mode the column layout must win, themes then style the column. */
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) var(--backskin-scoreboard-width, 300px);
+        /* Toolbar, then the list taking the rest of the height when the theme fixes it. */
+        grid-template-rows: auto minmax(0, 1fr);
+        grid-auto-flow: row dense;
+        column-gap: var(--backskin-scoreboard-gap, 24px);
+        align-items: start;
+    }
+    /* The other children of that container, reached through their scoreboard sibling: a `:has()`
+       followed by a combinator (`:has(> .scoreboard) > *`) made every DOM insertion anywhere in the
+       back-office restyle all the siblings (about 85% of the style cost of a large page in the
+       Editor). Same elements, same specificity. */
+    body.backskin-scoreboard-right * > .scoreboard ~ :not(.scoreboard),
+    body.backskin-scoreboard-right * > :not(.scoreboard):has(~ .scoreboard),
+    .scoreboard.backskin-side ~ :not(.scoreboard),
+    :not(.scoreboard):has(~ .scoreboard.backskin-side) {
+        grid-column: 1;
+        min-width: 0;
+        align-self: stretch;
+    }
+    body.backskin-scoreboard-right .scoreboard,
+    .scoreboard.backskin-side {
+        grid-column: 2;
+        grid-row: 1 / -1;
+        align-self: start;
+        max-height: 100%;
+        overflow-y: auto;
+        position: sticky;
+        top: var(--backskin-scoreboard-top, 0px);
+        /* Room under the last item once the column is scrolled to its end. Themes reset the
+           scoreboard's padding, so this wins; a theme tunes it through the variable. */
+        padding-bottom: var(--backskin-scoreboard-end, 16px) !important;
+    }
+    /* Stacked items: October's toolbar would otherwise scroll them sideways. */
+    body.backskin-scoreboard-right .scoreboard > [data-control="toolbar"],
+    .scoreboard.backskin-side > [data-control="toolbar"] {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        overflow: visible;
+        white-space: normal;
+    }
+    body.backskin-scoreboard-right .scoreboard .scoreboard-item,
+    .scoreboard.backskin-side .scoreboard-item {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+    /* October draws a chart as tall as its element when the page loads (67px in a row): a fixed
+       height here keeps the drawing small and leaves room for a longer legend. Never auto: the
+       chart would then grow with whatever height the theme gives the item. */
+    body.backskin-scoreboard-right .scoreboard .control-chart,
+    .scoreboard.backskin-side .control-chart {
+        height: var(--backskin-scoreboard-chart-size, 96px);
+    }
+    body.backskin-scoreboard-right .scoreboard .scoreboard-item :is(h4, p),
+    .scoreboard.backskin-side .scoreboard-item :is(h4, p) {
+        overflow-wrap: anywhere;
+    }
+    /* Horizontal scroll arrows have nothing to scroll in a column. */
+    body.backskin-scoreboard-right .scoreboard::before,
+    body.backskin-scoreboard-right .scoreboard::after,
+    .scoreboard.backskin-side::before,
+    .scoreboard.backskin-side::after {
+        display: none !important;
+    }
+}
