@@ -8,7 +8,7 @@ Un thème BackSkin **habille** October ; il ne le remplace pas. Navigation, form
 
 ## Fonctionnalités
 
-* **Deux thèmes gratuits**, Azure et Ink, en clair et en sombre, chacun dans son plugin ; douze autres sur la Marketplace October.
+* **26 thèmes**, en clair et en sombre, chacun dans son plugin : Azure et Ink sont gratuits, les 24 autres sont payants, sur la Marketplace October. Essayez-les tous dans la [démo en ligne](https://demo.backskin.digitalsky.fr/).
 * **Un thème par site** : chaque site du back-office porte son thème, choisi dans *Paramètres → Thèmes backend* ou dans *Paramètres → Sites*.
 * **Couleurs personnalisables par site** : modifier les couleurs qu'expose un thème (accent, barre latérale, texte…) sans toucher au code, avec un aperçu immédiat.
 * **Modes clair, sombre et automatique**, selon les réglages *Image de marque et apparence* d'October et le choix de chaque utilisateur.
@@ -47,7 +47,7 @@ Le même choix existe dans le formulaire de chaque site, **Paramètres → Sites
 
 ## D'autres thèmes
 
-Chaque thème est un plugin à part : Azure et Ink sont gratuits, les douze autres sont payants, à l'unité ou en lot, sur la Marketplace October. Une fois installé, un thème apparaît dans *Paramètres → Thèmes backend*. D'ici là, la même page le présente sous *Plus de thèmes BackSkin*, avec un lien vers sa page de la Marketplace October (ou *Bientôt* tant que le plugin n'est pas en ligne).
+Chaque thème est un plugin à part : Azure et Ink sont gratuits, les 24 autres sont payants, sur la Marketplace October. Vous pouvez tous les essayer dans la [démo en ligne](https://demo.backskin.digitalsky.fr/), dans un back-office temporaire rien qu'à vous. Une fois installé, un thème apparaît dans *Paramètres → Thèmes backend*. D'ici là, la même page le présente sous *Plus de thèmes BackSkin*, avec un lien vers sa page de la Marketplace October (ou *Bientôt* tant que le plugin n'est pas en ligne).
 
 Cette liste vient de `catalog.yaml`, à la racine de la bibliothèque : une entrée par code de thème, avec son nom, le code du plugin, la couleur d'accent, l'URL Marketplace (`marketplace`) et une description en anglais et en français. Les thèmes installés n'y figurent pas.
 
@@ -56,15 +56,27 @@ Cette liste vient de `catalog.yaml`, à la racine de la bibliothèque : une entr
 | Azure | `LucasPalomba.AzureSkin` | Gratuit. Barre latérale claire, contenu en cartes bordées |
 | Ink | `LucasPalomba.InkSkin` | Gratuit. Barre latérale presque noire et un seul vert émeraude |
 | Amethyst | `LucasPalomba.AmethystSkin` | Style fintech violet doux, rail d'icônes flottant |
+| Canopy | `LucasPalomba.CanopySkin` | En-tête en dégradé vert, cartes blanches qui le chevauchent |
+| Cobalt | `LucasPalomba.CobaltSkin` | Bleu roi affirmé sur une page quadrillée |
 | Frost | `LucasPalomba.FrostSkin` | Verre dépoli chaleureux sur une page crème |
+| Glacier | `LucasPalomba.GlacierSkin` | Verre dépoli bleuté sur un ciel pastel |
 | Graphite | `LucasPalomba.GraphiteSkin` | Anthracite et un seul rose vif |
+| Lavender | `LucasPalomba.LavenderSkin` | Relief doux lavande, un panneau flottant par rubrique |
 | Magenta | `LucasPalomba.MagentaSkin` | Sombre et haut de gamme, accent rose vif |
+| Marshmallow | `LucasPalomba.MarshmallowSkin` | Formes rebondies couleur bonbon, comme de la pâte à modeler |
+| Mint | `LucasPalomba.MintSkin` | Vert profond, touches de menthe et de citron vert, navigation en haut |
 | Mono | `LucasPalomba.MonoSkin` | Minimal, presque monochrome, très aéré |
+| Mosaic | `LucasPalomba.MosaicSkin` | Tuiles en dégradé doux et chiffres en points |
+| Notebook | `LucasPalomba.NotebookSkin` | Chaleureux et aéré, votre profil dans la barre latérale, vert sapin |
 | Onyx | `LucasPalomba.OnyxSkin` | Noir profond et filets d'un pixel |
+| Orchid | `LucasPalomba.OrchidSkin` | Relief doux et coloré, icônes de rubrique en pastilles |
 | Paper | `LucasPalomba.PaperSkin` | Monochrome éditorial, manchette de journal |
+| Pastel | `LucasPalomba.PastelSkin` | Lavande et pêche, cartes très arrondies |
 | Peach | `LucasPalomba.PeachSkin` | Chaleureux et aéré, touches d'orange doux |
+| Pebble | `LucasPalomba.PebbleSkin` | Relief gris monochrome, élément actif enfoncé |
 | Pitaya | `LucasPalomba.PitayaSkin` | Espace de travail fruité, prune profonde |
 | Sky | `LucasPalomba.SkySkin` | Deux panneaux flottants sur un gris bleuté |
+| Sonar | `LucasPalomba.SonarSkin` | Écran de contrôle bleu nuit et citron vert |
 | Studio | `LucasPalomba.StudioSkin` | Espace CRM calme et dense, indigo |
 | Terracotta | `LucasPalomba.TerracottaSkin` | Barre latérale blanche, pastille terre cuite |
 
@@ -110,4 +122,4 @@ Un thème avec des layouts PHP ou du JavaScript s'exécute avec la session de l'
 
 ## Licence
 
-Gratuit, y compris sur des sites commerciaux, mais pas libre : BackSkin reste la propriété de DigitalSky.fr et ne peuvent pas être redistribués, revendus ni présentés comme l'œuvre de quelqu'un d'autre. Voir [LICENSE.fr.md](LICENSE.fr.md). Les plugins gratuits Azure et Ink suivent cette même licence ; les thèmes payants ont la leur.
+Gratuit, y compris sur des sites commerciaux, mais pas libre : BackSkin reste la propriété de DigitalSky.fr et ne peut pas être redistribué, revendus ni présentés comme l'œuvre de quelqu'un d'autre. Voir [LICENSE.fr.md](LICENSE.fr.md). Les plugins gratuits Azure et Ink suivent cette même licence ; les thèmes payants ont la leur.

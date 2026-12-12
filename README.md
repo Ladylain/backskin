@@ -8,7 +8,7 @@ A BackSkin theme **dresses** October; it does not replace it. Navigation, forms,
 
 ## Features
 
-* **Two free themes**, Azure and Ink, light and dark, each in its own plugin; twelve more on the October Marketplace.
+* **26 themes**, light and dark, each in its own plugin: Azure and Ink are free, the 24 others are paid, on the October Marketplace. Try them all in the [online demo](https://demo.backskin.digitalsky.fr/).
 * **A theme per site**: each site of the back-office wears its own theme, chosen in *Settings → Backend themes* or in *Settings → Sites*.
 * **Colour customisation per site**: change the colours a theme exposes (accent, sidebar, text…) without touching code, with a live preview.
 * **Light, dark and automatic modes**, following October's *Branding & Appearance* settings and each user's choice.
@@ -47,7 +47,7 @@ The same choice is available on each site's form, in **Settings → Sites**, tab
 
 ## More themes
 
-Each theme is a separate plugin: Azure and Ink are free, the twelve others are paid, one by one or as a bundle, on the October Marketplace. Install one and it appears in *Settings → Backend themes*. Until then, the same page lists it under *More BackSkin themes*, with a link to its October Marketplace page (or *Coming soon* while the plugin is not online yet).
+Each theme is a separate plugin: Azure and Ink are free, the 24 others are paid, on the October Marketplace. You can try them all in the [online demo](https://demo.backskin.digitalsky.fr/), in a temporary back-office of your own. Install one and it appears in *Settings → Backend themes*. Until then, the same page lists it under *More BackSkin themes*, with a link to its October Marketplace page (or *Coming soon* while the plugin is not online yet).
 
 This list comes from `catalog.yaml` at the root of the library: one entry per theme code, with its name, plugin code, accent colour, Marketplace URL (`marketplace`) and an English and French description. Installed themes are left out.
 
@@ -56,15 +56,27 @@ This list comes from `catalog.yaml` at the root of the library: one entry per th
 | Azure | `LucasPalomba.AzureSkin` | Free. Light sidebar, content in bordered cards |
 | Ink | `LucasPalomba.InkSkin` | Free. Near-black sidebar and a single emerald |
 | Amethyst | `LucasPalomba.AmethystSkin` | Soft violet fintech look, floating icon rail |
+| Canopy | `LucasPalomba.CanopySkin` | Green gradient header, white cards overlapping it |
+| Cobalt | `LucasPalomba.CobaltSkin` | Bold royal blue on a grid-ruled page |
 | Frost | `LucasPalomba.FrostSkin` | Warm frosted glass on a cream page |
+| Glacier | `LucasPalomba.GlacierSkin` | Frosted blue glass over a pastel sky |
 | Graphite | `LucasPalomba.GraphiteSkin` | Charcoal with a single hot pink |
+| Lavender | `LucasPalomba.LavenderSkin` | Soft lavender relief, a floating panel per section |
 | Magenta | `LucasPalomba.MagentaSkin` | Premium dark anthracite with a hot pink accent |
+| Marshmallow | `LucasPalomba.MarshmallowSkin` | Puffy, candy-coloured shapes like modelling clay |
+| Mint | `LucasPalomba.MintSkin` | Deep green with mint and lime, top navigation |
 | Mono | `LucasPalomba.MonoSkin` | Minimal, near-monochrome, very airy |
+| Mosaic | `LucasPalomba.MosaicSkin` | Soft gradient tiles and dot-matrix figures |
+| Notebook | `LucasPalomba.NotebookSkin` | Warm and airy, your profile in the sidebar, fir green |
 | Onyx | `LucasPalomba.OnyxSkin` | Deep black and one-pixel rules |
+| Orchid | `LucasPalomba.OrchidSkin` | Colourful soft relief, section icons in coloured badges |
 | Paper | `LucasPalomba.PaperSkin` | Editorial monochrome, newspaper masthead |
+| Pastel | `LucasPalomba.PastelSkin` | Lavender and peach, very rounded cards |
 | Peach | `LucasPalomba.PeachSkin` | Warm and airy, soft orange accents |
+| Pebble | `LucasPalomba.PebbleSkin` | Monochrome grey relief, the active item pressed in |
 | Pitaya | `LucasPalomba.PitayaSkin` | Ripe-fruit workspace in deep plum |
 | Sky | `LucasPalomba.SkySkin` | Two soft floating panels on pale blue-grey |
+| Sonar | `LucasPalomba.SonarSkin` | Control screen in blue-black and lime |
 | Studio | `LucasPalomba.StudioSkin` | Calm, dense CRM workspace in indigo |
 | Terracotta | `LucasPalomba.TerracottaSkin` | White sidebar with a soft terracotta pill |
 
