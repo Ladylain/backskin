@@ -1,0 +1,81 @@
+/* Shared by every BackSkin theme: the popovers of the list filters (Author, Categories, dates…).
+   October draws them as a white box with a search field glued to its top edge; here they take the
+   theme's menu colours (--bk-pop-*, else the --backskin-color-* tokens). A theme that styles a part
+   itself wins: its stylesheet comes after this file. */
+html.backskin .control-popover > div:has(> form > .control-filter-popover) {
+    min-width: 260px;
+    overflow: hidden;
+    border: 1px solid var(--bk-pop-border, var(--backskin-color-border, rgba(0, 0, 0, .1)));
+    border-radius: var(--bk-pop-radius, 12px);
+    background: var(--bk-pop, var(--backskin-color-surface, #fff));
+    color: var(--bk-pop-text, var(--backskin-color-text, inherit));
+    box-shadow: var(--bk-pop-shadow, 0 18px 44px -14px rgba(0, 0, 0, .35), 0 2px 8px -2px rgba(0, 0, 0, .12));
+}
+
+/* Search field: inset from the edges instead of glued to the top of the box. */
+html.backskin .control-filter-popover .filter-search {
+    position: relative;
+}
+html.backskin .control-filter-popover .filter-search-input.form-control {
+    display: block;
+    width: calc(100% - 20px);
+    margin: 10px 10px 6px;
+    border-radius: var(--bk-field-radius, 8px);
+    background-color: var(--bk-field-bg, color-mix(in srgb, var(--backskin-color-text, #000) 4%, var(--bk-pop, var(--backskin-color-surface, #fff))));
+    border: 1px solid var(--bk-field-border, color-mix(in srgb, var(--backskin-color-text, #000) 16%, transparent));
+    color: inherit;
+    box-shadow: none;
+}
+html.backskin .control-filter-popover .filter-search-input.form-control:focus {
+    border-color: var(--backskin-color-accent, var(--bs-primary));
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--backskin-color-accent, var(--bs-primary)) 22%, transparent);
+    outline: 0;
+}
+/* The magnifier follows the inset field. */
+html.backskin .control-filter-popover .filter-search.storm-icon-pseudo::before {
+    right: 22px;
+}
+
+/* Choices: rows with room around them, highlighted in the theme's accent. */
+html.backskin .control-filter-popover :is(.filter-items, .filter-active-items) ul {
+    margin: 0;
+    padding: 4px 6px;
+}
+html.backskin .control-filter-popover :is(.filter-items, .filter-active-items) li > a {
+    display: block;
+    padding: 7px 10px;
+    border-radius: 8px;
+    color: inherit;
+    text-decoration: none;
+}
+html.backskin .control-filter-popover :is(.filter-items, .filter-active-items) li > a:is(:hover, :focus-visible) {
+    background: color-mix(in srgb, var(--backskin-color-accent, var(--bs-primary)) 10%, transparent);
+    outline: 0;
+}
+html.backskin .control-filter-popover .filter-items li > a::before {
+    color: var(--backskin-color-accent, var(--bs-primary));
+}
+html.backskin .control-filter-popover .filter-active-items {
+    border-top: 1px solid var(--bk-pop-border, var(--backskin-color-border, rgba(0, 0, 0, .1)));
+    background: color-mix(in srgb, var(--backskin-color-accent, var(--bs-primary)) 5%, transparent);
+}
+/* Nothing picked yet: no empty band above the buttons. */
+html.backskin .control-filter-popover .filter-active-items:not(:has(li)) {
+    display: none;
+}
+
+/* Footer with Apply and Clear. */
+html.backskin .control-filter-popover .filter-buttons {
+    padding: 10px;
+    border-top: 1px solid var(--bk-pop-border, var(--backskin-color-border, rgba(0, 0, 0, .1)));
+    border-radius: 0;
+    background: transparent;
+}
+
+/* Date and number filters: the fields use the width of the box. */
+html.backskin .control-filter-popover:not(.control-filter-box-popover) .filter-buttons {
+    margin-top: 4px;
+}
+html.backskin .control-filter-popover :is(.field-datepicker, .input-group, .form-control) {
+    max-width: 100%;
+}

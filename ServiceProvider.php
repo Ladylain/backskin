@@ -69,6 +69,7 @@ class ServiceProvider extends BaseServiceProvider
         $this->keepColorModePerSite();
         $this->placeScoreboard();
         $this->addStandardPalette();
+        $this->pointContentMenuAtFirstSection();
 
         // Layouts read their data from $backskinLayout instead of computing it in the markup.
         // The listener returns nothing: a value would replace the page.
@@ -80,6 +81,28 @@ class ServiceProvider extends BaseServiceProvider
         Event::listen('exception.beforeRender', function ($exception, $httpCode, $request) {
             return ThemeManager::instance()->handleLayoutFailure($exception, $request);
         }, 100);
+    }
+
+    /**
+     * pointContentMenuAtFirstSection: Tailor links its Content menu to tailor/entries, a URL that only
+     * exists followed by a section (tailor/entries/<section>) and answers 404 on its own. The menus of
+     * the themes follow the item's URL, so it is pointed at its first section the user may open.
+     */
+    protected function pointContentMenuAtFirstSection(): void
+    {
+        Event::listen('backend.page.beforeDisplay', function () {
+            $index = rtrim(\Backend::url('tailor/entries'), '/');
+            foreach (\BackendMenu::listMainMenuItems() as $item) {
+                $sideMenu = (array) $item->sideMenu;
+                if (rtrim((string) $item->url, '/') !== $index || !$sideMenu) {
+                    continue;
+                }
+                $first = reset($sideMenu);
+                if ($first && $first->url) {
+                    $item->url = $first->url;
+                }
+            }
+        });
     }
 
     /**
@@ -287,6 +310,8 @@ class ServiceProvider extends BaseServiceProvider
             $html .= '<link rel="stylesheet" href="' . e(Backskin::assetUrl('assets/css/scoreboard.css')) . '">' . PHP_EOL;
             // Dropdown menus with submenus stay unclipped in every theme.
             $html .= '<link rel="stylesheet" href="' . e(Backskin::assetUrl('assets/css/dropdown.css')) . '">' . PHP_EOL;
+            // List filter popovers in the theme's menu colours.
+            $html .= '<link rel="stylesheet" href="' . e(Backskin::assetUrl('assets/css/filter.css')) . '">' . PHP_EOL;
             // Tree section actions (Editor, Pages…) kept visible in every theme.
             $html .= '<link rel="stylesheet" href="' . e(Backskin::assetUrl('assets/css/treeview.css')) . '">' . PHP_EOL;
             // Settings menu: no second search box where the page finder already searches settings.

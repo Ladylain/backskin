@@ -2,6 +2,11 @@
 
 *[Version française](CHANGELOG.fr.md)*
 
+## 1.0.2
+
+* The *Content* menu of Tailor opens its first section: its own address (`tailor/entries`) answers 404 without a section, and the themes' menus follow it.
+* List filter popovers (Author, Categories, dates…) take the theme's menu colours in every theme: rounded box, inset search field, rows highlighted in the accent colour, no empty band above Apply and Clear (`assets/css/filter.css`).
+
 ## 1.0.1
 
 * *More BackSkin themes* now lists all 24 paid themes: the 12 new ones (Glacier, Lavender, Pebble, Orchid, Mint, Pastel, Notebook, Canopy, Mosaic, Cobalt, Sonar and Marshmallow) are added to the catalogue, with their preview.
