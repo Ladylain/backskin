@@ -137,3 +137,111 @@ themes:
         description:
             en: "A minimal, near-monochrome workspace, very airy: a light grey sidebar flush with the left edge, with thin outline icons and the current page as a small white chip with a hairline ring; a white page with a thin top bar, a wide search field and the account at the right; white panels with a faint border and tight corners, compact indicators with a small icon in a grey rounded square and a big black figure, and light tables with soft status pills. Black is the only strong colour; dark mode turns it into white. The menu folds into a rail of icons."
             fr: "Un espace de travail minimal, presque monochrome et très aéré : une barre latérale gris clair collée au bord gauche, aux icônes fines, avec la page courante en petite pastille blanche cerclée d'un filet ; une page blanche avec une fine barre du haut, une large recherche et le compte à droite ; des panneaux blancs bordés d'un filet léger aux coins serrés, des indicateurs compacts avec une petite icône dans un carré gris arrondi et un grand chiffre noir, et des tableaux clairs avec des statuts en pastilles douces. Le noir est la seule couleur forte ; le mode sombre le change en blanc. Le menu se replie en rail d'icônes."
+
+    glacier:
+        name: "Glacier"
+        plugin: LucasPalomba.GlacierSkin
+        accent: "#3E5BF2"
+        marketplace: ""
+        description:
+            en: "Frosted blue glass over a pastel sky of blues, lilacs and turquoise: a glass navigation bar set apart from the page, a search field that opens the page finder (Ctrl K), translucent cards with glowing edges, bright blue gradient buttons and dotted charts. Dark mode is night-blue glass over an ink sky."
+            fr: "Un verre dépoli bleuté posé sur un ciel pastel de bleus, de lilas et de turquoise : une barre de navigation de verre détachée de la page, un champ de recherche qui ouvre le chercheur de pages (Ctrl K), des cartes translucides aux bords lumineux, des boutons en dégradé bleu vif et des graphiques en pointillés ronds. Le mode sombre est un verre bleu nuit sur un ciel d'encre."
+
+    lavender:
+        name: "Lavender"
+        plugin: LucasPalomba.LavenderSkin
+        accent: "#232A5C"
+        marketplace: ""
+        description:
+            en: "Soft lavender relief: a column of raised icons that opens each section's pages in a floating panel, a magnifier that opens the page finder (Ctrl K), cards and buttons that look carved out of the page, pressed-in fields and midnight blue charts. Dark mode is a deep violet relief."
+            fr: "Un relief doux couleur lavande : une colonne d'icônes en relief qui ouvre les pages de chaque section dans un panneau flottant, une loupe qui ouvre le chercheur de pages (Ctrl K), des cartes et des boutons qui semblent sculptés dans la page, des creux pour les champs et des graphiques bleu nuit. Le mode sombre est un relief violet profond."
+
+    pebble:
+        name: "Pebble"
+        plugin: LucasPalomba.PebbleSkin
+        accent: "#121417"
+        marketplace: ""
+        description:
+            en: "Monochrome grey relief, as clean as a polished pebble: a raised sidebar with the profile photo at the top, a pressed-in search field that opens the page finder (Ctrl K), domed cards, the active item pushed into the page and black and grey charts. Dark mode is a charcoal relief."
+            fr: "Un relief gris monochrome, net comme un galet poli : une barre latérale en relief avec la photo de profil en tête, un champ de recherche creusé qui ouvre le chercheur de pages (Ctrl K), des cartes bombées, l'élément actif enfoncé dans la page et des graphiques noirs et gris. Le mode sombre est un relief anthracite."
+
+    orchid:
+        name: "Orchid"
+        plugin: LucasPalomba.OrchidSkin
+        accent: "#C93CB8"
+        marketplace: ""
+        description:
+            en: "Light relief dotted with bright colours: each section has its icon in a coloured badge, a search field that opens the page finder (Ctrl K), soft raised cards, orchid buttons and multicoloured charts. Dark mode is a plum relief."
+            fr: "Un relief clair ponctué de couleurs vives : chaque section a son icône dans une pastille colorée, un champ de recherche qui ouvre le chercheur de pages (Ctrl K), des cartes en relief doux, des boutons orchidée et des graphiques multicolores. Le mode sombre est un relief prune."
+
+    mint:
+        name: "Mint"
+        plugin: LucasPalomba.MintSkin
+        accent: "#17804F"
+        marketplace: ""
+        description:
+            en: "Deep green with touches of mint, lime and pink: a top navigation bar with the section's pages on a second row, a search field that opens the page finder (Ctrl K), large rounded cards, coloured figures and lively charts. Light mode is a bright sea green."
+            fr: "Un vert profond et des touches menthe, citron et rose : une barre de navigation en haut avec les pages de la section sur une deuxième ligne, un champ de recherche qui ouvre le chercheur de pages (Ctrl K), de grandes cartes arrondies, des chiffres colorés et des graphiques vifs. Le mode clair est un vert d'eau lumineux."
+
+    pastel:
+        name: "Pastel"
+        plugin: LucasPalomba.PastelSkin
+        accent: "#2B2357"
+        marketplace: ""
+        description:
+            en: "Lavender and peach pastels on a blue-grey background: a top navigation bar with the section's pages on a second row, a search field that opens the page finder (Ctrl K), very rounded white cards, colour badges and gentle charts. Dark mode is an indigo night."
+            fr: "Des pastels lavande et pêche sur un fond bleu-gris : une barre de navigation en haut avec les pages de la section sur une deuxième ligne, un champ de recherche qui ouvre le chercheur de pages (Ctrl K), des cartes blanches très arrondies, des pastilles de couleur et des graphiques tendres. Le mode sombre est une nuit indigo."
+
+    notebook:
+        name: "Notebook"
+        plugin: LucasPalomba.NotebookSkin
+        accent: "#23764F"
+        marketplace: ""
+        description:
+            en: "A warm, airy notebook: a white sidebar with the profile photo at the top, a search field that opens the page finder (Ctrl K), white cards with soft corners, fir green buttons and warm-toned charts. Dark mode is warm dark paper."
+            fr: "Un carnet chaleureux et aéré : une barre latérale blanche avec la photo de profil en tête, un champ de recherche qui ouvre le chercheur de pages (Ctrl K), des cartes blanches aux coins doux, des boutons vert sapin et des graphiques aux tons chauds. Le mode sombre est un papier sombre et chaud."
+
+    canopy:
+        name: "Canopy"
+        plugin: LucasPalomba.CanopySkin
+        accent: "#0E7A57"
+        marketplace: ""
+        description:
+            en: "A large green gradient across the top of the page: white navigation on the gradient, with the section's pages on a second row, a search field that opens the page finder (Ctrl K), white cards overlapping the gradient and green charts. Dark mode is a forest at night."
+            fr: "Un grand dégradé vert en tête de page : la navigation en haut, en blanc sur le dégradé, avec les pages de la section sur une deuxième ligne, un champ de recherche qui ouvre le chercheur de pages (Ctrl K), des cartes blanches qui chevauchent le dégradé et des graphiques verts. Le mode sombre est une forêt de nuit."
+
+    mosaic:
+        name: "Mosaic"
+        plugin: LucasPalomba.MosaicSkin
+        accent: "#1F1E1B"
+        marketplace: ""
+        description:
+            en: "Tiles in soft gradients on a greige background: a sidebar where the active section is a black pill marked with a lime dot, a search field that opens the page finder (Ctrl K), coloured tile cards, dot-matrix figures and gradient charts. Dark mode is a mosaic on black."
+            fr: "Des tuiles en dégradés doux sur un fond grège : une barre latérale où la section active est une pilule noire marquée d'un point citron, un champ de recherche qui ouvre le chercheur de pages (Ctrl K), des cartes-tuiles colorées, des chiffres en points lumineux et des graphiques en dégradé. Le mode sombre est une mosaïque sur fond noir."
+
+    cobalt:
+        name: "Cobalt"
+        plugin: LucasPalomba.CobaltSkin
+        accent: "#2626D9"
+        marketplace: ""
+        description:
+            en: "Bold royal blue on a grid-ruled page: a white sidebar where the active section is a solid blue block, a search field that opens the page finder (Ctrl K), crisp white cards, royal blue buttons and blue charts. Dark mode is a midnight blue grid."
+            fr: "Un bleu roi franc sur une page quadrillée : une barre latérale blanche où la section active est un bloc bleu plein, un champ de recherche qui ouvre le chercheur de pages (Ctrl K), des cartes blanches nettes, des boutons bleu roi et des graphiques bleus. Le mode sombre est un quadrillage bleu nuit."
+
+    sonar:
+        name: "Sonar"
+        plugin: LucasPalomba.SonarSkin
+        accent: "#4F7500"
+        marketplace: ""
+        description:
+            en: "A control-screen dashboard in blue-black and lime: a column of icons that opens each section's pages in a floating panel, a magnifier that opens the page finder (Ctrl K), cards outlined with fine lines, figures in a technical typeface and glowing charts. Light mode is a light grey screen with olive accents."
+            fr: "Un tableau de bord d'écran de contrôle, bleu-noir et vert citron : une colonne d'icônes qui ouvre les pages de chaque section dans un panneau flottant, une loupe qui ouvre le chercheur de pages (Ctrl K), des cartes cerclées de fins traits, des chiffres en caractères techniques et des graphiques lumineux. Le mode clair est un écran gris clair aux accents olive."
+
+    marshmallow:
+        name: "Marshmallow"
+        plugin: LucasPalomba.MarshmallowSkin
+        accent: "#6A48F0"
+        marketplace: ""
+        description:
+            en: "A back-office made of rounded shapes, like modelling clay: puffy buttons and cards with soft shadows, candy colours, a search field that opens the page finder (Ctrl K), rounded headings and pastel charts. Dark mode is marshmallow by night."
+            fr: "Un back-office tout en rondeurs, comme de la pâte à modeler : des boutons et des cartes gonflés aux ombres douces, des couleurs bonbon, un champ de recherche qui ouvre le chercheur de pages (Ctrl K), des titres ronds et des graphiques pastel. Le mode sombre est une guimauve à la lueur de la nuit."

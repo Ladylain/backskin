@@ -2,6 +2,10 @@
 
 *[Version française](CHANGELOG.fr.md)*
 
+## 1.0.1
+
+* *More BackSkin themes* now lists all 24 paid themes: the 12 new ones (Glacier, Lavender, Pebble, Orchid, Mint, Pastel, Notebook, Canopy, Mosaic, Cobalt, Sonar and Marshmallow) are added to the catalogue, with their preview.
+
 ## 1.0.0 — first release as a Composer library
 
 * **BackSkin becomes a Composer library** (`lucaspalomba/backskin`) instead of an October plugin. Laravel discovers its service provider; theme plugins require it in their `composer.json` and no longer declare `$require = ['LucasPalomba.Backskin']`. `backskin:create` now needs `--plugin` and reminds you of that line.
